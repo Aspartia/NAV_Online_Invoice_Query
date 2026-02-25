@@ -1,4 +1,4 @@
-# NAV Invoice Exporter (INBOUND + OUTBOUND)
+## NAV Invoice Exporter (INBOUND + OUTBOUND)
 Exports invoice digests from the Hungarian NAV Online Számla API (v3) into a structured Excel file with three sheets:
 - OUTBOUND
 - INBOUND
