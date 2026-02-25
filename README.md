@@ -1,7 +1,4 @@
 # NAV Invoice Exporter (INBOUND + OUTBOUND)
-
-NAV Invoice Exporter (INBOUND + OUTBOUND)
-
 Exports invoice digests from the Hungarian NAV Online Számla API (v3) into a structured Excel file with three sheets:
 - OUTBOUND
 - INBOUND
@@ -10,7 +7,6 @@ Exports invoice digests from the Hungarian NAV Online Számla API (v3) into a st
 This project is designed for automated accounting / reporting workflows and supports long date ranges with 35-day slicing to comply with NAV API limitations.
 
 ## Features
-
 NAV Online Számla API v3 integration
 Secure SHA-512 + SHA3-512 request signing
 Automatic 35-day date slicing
@@ -26,7 +22,6 @@ Enterprise-ready structure
 Only invoice digests are exported (not full invoice XML)
 
 ## Project Structure
-
 nav-invoice-exporter/
 ├─ run.ps1
 ├─ requirements.txt
@@ -41,13 +36,11 @@ nav-invoice-exporter/
       └─ export_excel.py
 
 ## Requirements
-
 Python 3.10+
 NAV Online Számla API technical user credentials
 Windows (for optional auto-open feature)
 
 ## Setup
-
 1) Create and activate a virtual environment: python -m venv .venv
 2) Activate virtual environment:.venv\Scripts\activate
 3) Install dependencies: pip install -r requirements.txt
@@ -109,4 +102,3 @@ HTTP errors
 NAV validation errors
 Pagination issues
 Empty responses
-
